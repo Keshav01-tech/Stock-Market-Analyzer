@@ -1,0 +1,27 @@
+research_task:
+  description: >
+    Gather comprehensive, up-to-date stock market data and news for a specified symbol or set of symbols. Collect the latest price, trading volume, company profile, sector information, and important recent news or events related to the stock(s). Focus on data points and headlines that could impact trading, investment decisions, or portfolio value.
+  expected_output: >
+    - Stock Profiles: Brief overview for each symbol, including company description, sector, and ticker.
+    - Market Data: Latest price, daily high/low, open, previous close, change percent, volume, and trading day for each stock.
+    - Relevant News: Bullet list of notable headlines or events impacting the company or its sector (with date and short summary).
+    - Output should be well-structured for easy review by analysts or downstream agents.
+
+analysis_task:
+  description: >
+    Analyze all gathered market data and news to generate actionable insights. Assess overall stock trends, volatility, sentiment from recent news, and potential risk factors. Identify opportunities or threats that may affect portfolio performance, and summarize key analytical findings in clear terms.
+  expected_output: >
+    - Trend Analysis: Summary of price and volume directions (bullish, bearish, sideways) for each stock.
+    - Volatility Assessment: Indicate if the stock or sector is experiencing high, moderate, or low volatility.
+    - News Sentiment: Brief assessment of recent news impact (positive, neutral, or negative) for each symbol.
+    - Risks & Opportunities: Bullet points highlighting major threats or chances for growth based on current data.
+    - Output should be concise, formatted for quick understanding, and structured for the advisor agent or portfolio manager.
+
+advice_task:
+  description: >
+    Transform analytical findings and user portfolio goals into specific, actionable investment recommendations. Based on input from the analysis (trends, sentiment, volatility) and user risk tolerance, determine whether to issue a "Buy", "Hold", or "Sell" notice for each symbol. Highlight any risk alerts and provide concise advice on portfolio adjustments, diversification, or caution as needed.
+  expected_output: >
+    - Stock Recommendations: For each symbol, clearly state "Buy", "Hold", or "Sell" guidance with one-sentence justification.
+    - Risk Alerts: Flag any high volatility, negative news, or sector-wide pressures and issue tailored caution statements.
+    - Portfolio Advice: Brief, user-focused suggestions for portfolio rebalancing or further research.
+    - Output must be direct, easy to act on, and formatted for quick reference by investors or decision-makers.
